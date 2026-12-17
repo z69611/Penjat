@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Nombre en Interval</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script>
+      function interval (){
+    const limiteinferior = -1, limitesuperior = 1;
+        var numero;
+        numero = document.getElementById("numero").value;
+        if ((numero < limitesuperior) && (numero > limiteinferior)){
+            alert("Tu numero esta disponible dentro del intervalo");
+        } else {
+        alert("Tu numero no esta disponible dentro del intervalo");
+      }
+      }
+    </script>
+    </head>
+    <body>
+<form action="/action_page.php">
+  <label for="numero">introduce un numero:</label>
+  <input type="number" id="numero" name="numero"><br><br>
+<button onclick="interval()">verificar</button>
+</form>
+    </body>
+</html>

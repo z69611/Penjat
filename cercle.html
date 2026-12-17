@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Nombre en Interval</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script>
+      function cercle(){
+        var numero = document.getElementById("numero").value;
+        var perimetro = 2 * Math.PI * numero;
+        var area = 2 * Math.PI * numero;
+          alert("resultado perimetro" + perimetro + ",area "+ area);
+    }
+    </script>
+    </head>
+    <body>
+<form action="/action_page.php">
+  <label for="numero">pon el radio:</label>
+  <input type="number" id="numero" name="numero">
+<button onclick="cercle()">comprobar</button>
+</form>
+    </body>
+</html>

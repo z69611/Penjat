@@ -1,0 +1,32 @@
+                    <!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script>
+      function esconder_imagen(){
+      document.getElementById("esconder_imagen").hidden = true;
+    }
+      function alternar_imagen(){
+      document.getElementById("alternar_imagen").width="180"; height="115";
+        
+    }
+    </script>
+    </head>
+    <body>
+        <img src="img/ahorcado_0.png" onclick="alert('Gracias por pinchar, pero has muerto');"
+         alt="" width="300" height="295"/>
+        <img src="img/ahorcado_1.png" ondblclick="alert('Gracias por pinchar, cuidado que estas a punto de morir');"
+         alt="" width="300" height="295"/>
+        <img id="esconder_imagen" src="img/ahorcado_2.png" alt="" width="300" height="295"/>
+        <img src="img/ahorcado_3.png" onmousedown="alert('Tu letra efectivamente no esta sigue asi y perderas');" alt="" width="300" height="295"/>
+        <img src="img/ahorcado_4.png" onmousemove="alert('el terces fallo seguido,vas a hacer record con la perdida mas rapida');" alt="" width="300" height="295"/>
+        <img src="img/ahorcado_5.png" onkeypress="alert('segundo fallocompañero,recuerda, no hay dos sin tres');" alt="" width="300" height="295"/>
+        <img src="img/ahorcado_6.png" onclick="alert('primer fallo,o espabilas o no vas a durar nada');" alt="" width="300" height="295"/>
+    </body>
+</html>
